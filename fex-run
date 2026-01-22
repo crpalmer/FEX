@@ -1,0 +1,5 @@
+#!/bin/bash -e
+
+export PATH="/home/crpalmer/FEX/root/usr/bin:$PATH"
+export LD_LIBRARY_PATH="/home/crpalmer/FEX/root/usr/lib64:$LD_LIBRARY_PATH"
+FEXInterpreter $*
